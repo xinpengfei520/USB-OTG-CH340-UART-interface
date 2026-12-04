@@ -436,10 +436,14 @@ USB-OTG-CH340-UART-interface/
    `feat: 增加 Flow 接收 API`。
 4. 提交 Pull Request，并说明你测试过的硬件型号。
 
+## 作者
+
+**作者：Feifei**（[@xinpengfei520](https://github.com/xinpengfei520)）
+
 ## 许可证
 
 ```
-Copyright (C) 2018-2026 x-sir, USB-OTG-CH340-UART-interface Open Source Project
+Copyright (C) 2018-2026 Feifei, USB-OTG-CH340-UART-interface Open Source Project
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

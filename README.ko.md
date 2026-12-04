@@ -444,10 +444,14 @@ Kotlin, Gradle, AndroidX는 이미 최신에 가깝습니다.
    `feat: Flow 기반 수신 API 추가`.
 4. Pull Request를 생성하고 테스트한 하드웨어를 적어 주세요.
 
+## 작성자
+
+**작성자:** Feifei ([@xinpengfei520](https://github.com/xinpengfei520))
+
 ## 라이선스
 
 ```
-Copyright (C) 2018-2026 x-sir, USB-OTG-CH340-UART-interface Open Source Project
+Copyright (C) 2018-2026 Feifei, USB-OTG-CH340-UART-interface Open Source Project
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

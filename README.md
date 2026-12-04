@@ -446,10 +446,14 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
    `feat: add flow-based receive API`.
 4. Open a pull request and describe the hardware you tested with.
 
+## Author
+
+**Author:** Feifei ([@xinpengfei520](https://github.com/xinpengfei520))
+
 ## License
 
 ```
-Copyright (C) 2018-2026 x-sir, USB-OTG-CH340-UART-interface Open Source Project
+Copyright (C) 2018-2026 Feifei, USB-OTG-CH340-UART-interface Open Source Project
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

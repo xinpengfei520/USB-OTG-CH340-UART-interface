@@ -449,10 +449,14 @@ compileSdk、Kotlin、Gradle、AndroidX はすでに最新に近い状態です�
    `feat: Flow ベースの受信 API を追加`。
 4. Pull Request を作成し、動作確認したハードウェアを記載してください。
 
+## 作者
+
+**作者：Feifei**（[@xinpengfei520](https://github.com/xinpengfei520)）
+
 ## ライセンス
 
 ```
-Copyright (C) 2018-2026 x-sir, USB-OTG-CH340-UART-interface Open Source Project
+Copyright (C) 2018-2026 Feifei, USB-OTG-CH340-UART-interface Open Source Project
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
