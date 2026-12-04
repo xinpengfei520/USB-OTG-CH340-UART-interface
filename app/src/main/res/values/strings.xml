@@ -1,3 +1,22 @@
-<resources>
-    <string name="app_name">ch340-host</string>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">CH340 Host</string>
+
+    <string name="status_connected">USB: CH340 connected</string>
+    <string name="status_disconnected">USB: CH340 not connected</string>
+
+    <string name="hint_input_ascii">Enter text to send</string>
+    <string name="hint_input_hex">Enter HEX bytes, e.g. 01 0A FF</string>
+    <string name="format_ascii">ASCII</string>
+    <string name="format_hex">HEX</string>
+    <string name="send">Send</string>
+    <string name="clear">Clear</string>
+    <string name="received_data">Received data</string>
+
+    <string name="empty_input">Send data cannot be empty</string>
+    <string name="invalid_hex">Invalid HEX string</string>
+    <string name="device_not_ready">CH340 is not ready. Check the USB connection.</string>
+    <string name="send_failed">Send failed (code %1$d)</string>
+    <string name="send_success" tools:ignore="PluralsCandidate">Sent %1$d bytes</string>
+    <string name="permission_granted">USB permission granted</string>
+    <string name="permission_denied">USB permission denied</string>
 </resources>

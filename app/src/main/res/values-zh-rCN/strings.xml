@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CH340 串口助手</string>
+
+    <string name="status_connected">USB：CH340 已连接</string>
+    <string name="status_disconnected">USB：CH340 未连接</string>
+
+    <string name="hint_input_ascii">输入要发送的文本</string>
+    <string name="hint_input_hex">输入 HEX 字节，例如 01 0A FF</string>
+    <string name="format_ascii">ASCII</string>
+    <string name="format_hex">HEX</string>
+    <string name="send">发送</string>
+    <string name="clear">清空</string>
+    <string name="received_data">接收数据</string>
+
+    <string name="empty_input">发送数据不能为空</string>
+    <string name="invalid_hex">HEX 字符串格式不正确</string>
+    <string name="device_not_ready">CH340 尚未就绪，请检查 USB 连接</string>
+    <string name="send_failed">发送失败（错误码 %1$d）</string>
+    <string name="send_success">已发送 %1$d 字节</string>
+    <string name="permission_granted">已获得 USB 权限</string>
+    <string name="permission_denied">USB 权限被拒绝</string>
+</resources>

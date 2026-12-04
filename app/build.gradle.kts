@@ -1,0 +1,59 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+}
+
+android {
+    namespace = "com.xpf.ch340_host"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.xpf.ch340_host"
+        minSdk = 21
+        // The bundled CH34x driver creates PendingIntents and registers broadcast
+        // receivers without the flags required for targetSdk 31+. Keep targetSdk 30
+        // until the vendor driver is updated. See docs/MIGRATION.md.
+        targetSdk = 30
+        versionCode = 2
+        versionName = "2.0.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        viewBinding = true
+    }
+
+    lint {
+        // The closed-source WCH driver cannot run with targetSdk 31+. This sample
+        // is distributed via GitHub, not Google Play, so the Play target-API
+        // requirement does not apply. See docs/MIGRATION.md.
+        disable += "ExpiredTargetSdkVersion"
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
+}
+
+dependencies {
+    implementation(project(":ch340-library"))
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
+    testImplementation(libs.junit)
+}

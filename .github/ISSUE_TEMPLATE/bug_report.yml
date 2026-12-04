@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a problem with the library or sample app
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Hardware issues are hard to reproduce, so
+        please fill in as much detail as possible.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the problem and what you expected.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Connect the CH340 board...
+        2. Open the sample app...
+        3. Tap Send...
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Android device and OS version
+      placeholder: "Pixel 6, Android 14"
+    validations:
+      required: true
+
+  - type: input
+    id: ch340
+    attributes:
+      label: CH340 board / chip
+      placeholder: "CH340G module, USB ID 1a86:7523"
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: Target device and baud rate
+      placeholder: "Arduino Uno, 9600 8N1"
+
+  - type: input
+    id: version
+    attributes:
+      label: Library version / commit
+      placeholder: "v2.0.0 or commit SHA"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logcat output
+      description: Filter by `CH340`, `InitCH340`, `CH340Util`, `ReadDataRunnable`.
+      render: shell
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I am using `targetSdk <= 30` (required by the bundled WCH driver)
+          required: true
+        - label: I have read the README FAQ and docs/MIGRATION.md
+          required: true

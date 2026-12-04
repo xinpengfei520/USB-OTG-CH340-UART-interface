@@ -4,40 +4,97 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="10dp"
-    tools:context="com.xpf.ch340_host.MainActivity">
+    android:padding="12dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/status_disconnected"
+        android:textStyle="bold" />
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
         android:gravity="center_vertical"
         android:orientation="horizontal">
 
         <EditText
             android:id="@+id/etContent"
             android:layout_width="0dp"
-            android:layout_height="200dp"
+            android:layout_height="160dp"
             android:layout_weight="1"
-            android:gravity="start"
-            android:hint="Input need send data" />
+            android:gravity="top|start"
+            android:hint="@string/hint_input_ascii"
+            android:inputType="textMultiLine"
+            android:importantForAutofill="no" />
 
         <Button
             android:id="@+id/btnFormat"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Ascii" />
+            android:layout_marginStart="8dp"
+            android:minWidth="88dp"
+            android:text="@string/format_ascii"
+            android:textAllCaps="false" />
     </LinearLayout>
 
-    <Button
-        android:id="@+id/btnSend"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="10dp"
-        android:background="@color/colorPrimary"
-        android:padding="10dp"
-        android:text="Send"
-        android:textAllCaps="false"
-        android:textColor="#FFFFFF"
-        android:textSize="18sp" />
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal"
+        tools:ignore="ButtonStyle">
+
+        <Button
+            android:id="@+id/btnSend"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@color/colorPrimary"
+            android:text="@string/send"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            tools:ignore="ButtonStyle" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/clear"
+            android:textAllCaps="false"
+            tools:ignore="ButtonStyle" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/received_data"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:id="@+id/scrollReceive"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_weight="1"
+        android:background="@android:color/black"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/tvReceive"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="@android:color/holo_green_light"
+            android:textIsSelectable="true"
+            android:textSize="12sp"
+            tools:text="12:00:00.000 [5 B] RX: 68656c6c6f  |  hello" />
+    </ScrollView>
 
 </LinearLayout>

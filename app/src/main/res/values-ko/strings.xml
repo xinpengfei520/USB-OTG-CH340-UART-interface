@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CH340 시리얼</string>
+
+    <string name="status_connected">USB: CH340 연결됨</string>
+    <string name="status_disconnected">USB: CH340 연결되지 않음</string>
+
+    <string name="hint_input_ascii">전송할 텍스트 입력</string>
+    <string name="hint_input_hex">HEX 바이트 입력 (예: 01 0A FF)</string>
+    <string name="format_ascii">ASCII</string>
+    <string name="format_hex">HEX</string>
+    <string name="send">전송</string>
+    <string name="clear">지우기</string>
+    <string name="received_data">수신 데이터</string>
+
+    <string name="empty_input">전송할 데이터를 입력하세요</string>
+    <string name="invalid_hex">HEX 문자열이 올바르지 않습니다</string>
+    <string name="device_not_ready">CH340이 준비되지 않았습니다. USB 연결을 확인하세요.</string>
+    <string name="send_failed">전송 실패 (코드 %1$d)</string>
+    <string name="send_success">%1$d바이트 전송됨</string>
+    <string name="permission_granted">USB 권한이 허용되었습니다</string>
+    <string name="permission_denied">USB 권한이 거부되었습니다</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">CH340 シリアル</string>
+
+    <string name="status_connected">USB：CH340 接続済み</string>
+    <string name="status_disconnected">USB：CH340 未接続</string>
+
+    <string name="hint_input_ascii">送信するテキストを入力</string>
+    <string name="hint_input_hex">HEX バイトを入力（例: 01 0A FF）</string>
+    <string name="format_ascii">ASCII</string>
+    <string name="format_hex">HEX</string>
+    <string name="send">送信</string>
+    <string name="clear">クリア</string>
+    <string name="received_data">受信データ</string>
+
+    <string name="empty_input">送信データを入力してください</string>
+    <string name="invalid_hex">HEX 文字列が正しくありません</string>
+    <string name="device_not_ready">CH340 の準備ができていません。USB 接続を確認してください。</string>
+    <string name="send_failed">送信に失敗しました（コード %1$d）</string>
+    <string name="send_success">%1$d バイトを送信しました</string>
+    <string name="permission_granted">USB 権限を取得しました</string>
+    <string name="permission_denied">USB 権限が拒否されました</string>
+</resources>
