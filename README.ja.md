@@ -7,7 +7,7 @@
 [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](CHANGELOG.md)
 [![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Gradle](https://img.shields.io/badge/Gradle-8.13-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
+[![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
 
@@ -65,7 +65,7 @@ UART デバイス向けのシリアル通信レイヤーとしてそのまま利
 - ✅ **受信コールバック** — バックグラウンドスレッドで生バイトを受信
 - ✅ **UART 設定変更** — ボーレート、データビット、ストップビット、パリティ、フロー制御
 - ✅ **Kotlin ファースト / Java 対応** — `@JvmStatic` API で Java からも利用可能
-- ✅ **モダンなツールチェーン** — Kotlin 2.2、AGP 8.13、Gradle 8.13、AndroidX
+- ✅ **モダンなツールチェーン** — Kotlin 2.2、AGP 9.5、Gradle 9.9、AndroidX
 - ✅ **軽量** — ライブラリモジュールの依存はバイナリドライバ JAR のみ
 - ✅ **4 言語 UI** — English、简体中文、日本語、한국어。アプリ内で切り替え可能（既定はシステムに従う）
 
@@ -117,7 +117,7 @@ graph TB
 | Android | 5.0+（API 21） |
 | USB | USB Host / OTG 対応 |
 | チップ | CH340G、CH340C、CH340N および互換モジュール（VID `0x1A86` / PID `0x7523`） |
-| ビルド | JDK 17、Android SDK 36、Gradle 8.13 |
+| ビルド | JDK 17、Android SDK 36、Gradle 9.9.3 |
 | ツール | 最新の安定版 Android Studio または Gradle CLI |
 
 ## インストール
@@ -375,8 +375,8 @@ USB-OTG-CH340-UART-interface/
 | `compileSdk` | 36 |
 | `minSdk` | 21 |
 | `targetSdk`（サンプル） | 30 |
-| Kotlin | 2.2.21 |
-| Gradle / AGP | 8.13 / 8.13.2 |
+| Kotlin | 2.2.10（AGP 内蔵） |
+| Gradle / AGP | 9.9.3 / 9.5.3 |
 
 **なぜ `targetSdk = 30` なのか？** 同梱の WCH ドライバはクローズドソースの
 バイナリで、`PendingIntent` の作成と BroadcastReceiver の登録が Android 12+

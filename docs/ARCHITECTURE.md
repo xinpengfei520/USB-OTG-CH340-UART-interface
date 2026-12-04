@@ -213,7 +213,8 @@ byte)` signature.
 
 ## 9. Build system
 
-- Gradle 8.13 (wrapper), Android Gradle Plugin 8.13.2, Kotlin 2.2.21.
+- Gradle 9.9.3 (wrapper), Android Gradle Plugin 9.5.3, Kotlin 2.2.10 through
+  AGP's built-in Kotlin support (the `kotlin-android` plugin is not applied).
 - Gradle Kotlin DSL with a version catalog at `gradle/libs.versions.toml`.
 - `compileSdk = 36`, `minSdk = 21`.
 - `targetSdk = 30` for the sample app because the closed-source WCH driver

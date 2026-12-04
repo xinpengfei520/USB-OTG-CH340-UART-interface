@@ -9,8 +9,8 @@ Android library + sample app for communicating with CH340/CH341 USB-to-UART
 adapters over USB OTG without root. The library wraps the closed-source WCH
 `CH34xUARTDriver.jar`; the app is a small serial terminal.
 
-- Language: Kotlin 2.2.21 (library and app), Gradle Kotlin DSL
-- Build: Gradle 8.13, AGP 8.13.2, JDK 17, compileSdk 36, minSdk 21
+- Language: Kotlin 2.2.10 via AGP 9 built-in Kotlin, Gradle Kotlin DSL
+- Build: Gradle 9.9.3, AGP 9.5.3, JDK 17, compileSdk 36, minSdk 21
 - Sample app targetSdk: **30** — intentional, do not raise (see Gotchas)
 - Artifacts: `:app` (application), `:ch340-library` (Android library)
 - Package names: `com.xpf.ch340_host`, `com.xpf.ch340_library`
@@ -48,7 +48,7 @@ Supporting docs: `docs/ARCHITECTURE.md` (design), `docs/ARCHITECTURE.zh-CN.md`
 ./gradlew assembleDebug testDebugUnitTest
 
 # Regenerate the Gradle wrapper (only when changing Gradle)
-./gradlew wrapper --gradle-version 8.13 --distribution-type bin
+./gradlew wrapper --gradle-version 9.9.3 --distribution-type bin
 ```
 
 The build needs JDK 17 and an Android SDK with platform 36. Point Gradle at the
@@ -64,6 +64,9 @@ the default build. Instrumented tests are not used.
 
 ## Architecture rules
 
+- AGP 9 compiles Kotlin through built-in Kotlin. Do not apply
+  `org.jetbrains.kotlin.android` or add a Kotlin Gradle plugin to the version
+  catalog; `jvmTarget` follows `compileOptions.targetCompatibility` (17).
 - `InitCH340` and `CH340Master` are Kotlin `object`s. Public API members must be
   annotated `@JvmStatic` so Java callers keep working.
 - `CH340Util` is a stateless `object`; keep encoding logic pure and unit-testable.
@@ -78,6 +81,8 @@ the default build. Instrumented tests are not used.
   duplicated in `app/src/main/res/xml/usb_filter.xml`; change both together.
 - Do not add `jcenter()`. Repositories are `google()` + `mavenCentral()`.
 - Use the version catalog (`gradle/libs.versions.toml`) for dependencies.
+- AGP 9 uses the new DSL exclusively; legacy APIs such as `kotlinOptions`,
+  `applicationVariants` and `resourceConfigurations` are not available.
 
 ## Gotchas
 

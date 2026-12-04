@@ -175,7 +175,8 @@ WCH 的 `SetConfig(int, byte, byte, byte, byte)`。
 
 ## 9. 构建配置
 
-- Gradle 8.13、Android Gradle Plugin 8.13.2、Kotlin 2.2.21。
+- Gradle 9.9.3、Android Gradle Plugin 9.5.3、Kotlin 2.2.10（由 AGP 内置 Kotlin 提供，
+  不再应用 `kotlin-android` 插件）。
 - 使用 Gradle Kotlin DSL + 版本目录 `gradle/libs.versions.toml`。
 - `compileSdk = 36`，`minSdk = 21`。
 - 示例应用 `targetSdk = 30`：闭源 WCH 驱动创建 `PendingIntent` 和注册广播时

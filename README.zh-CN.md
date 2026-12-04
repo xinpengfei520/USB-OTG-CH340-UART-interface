@@ -7,7 +7,7 @@
 [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](CHANGELOG.md)
 [![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Gradle](https://img.shields.io/badge/Gradle-8.13-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
+[![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
 
@@ -63,7 +63,7 @@ UART 设备的串口通信层。
 - ✅ **接收回调** —— 在后台线程收到原始字节
 - ✅ **串口可配置** —— 波特率、数据位、停止位、校验位、流控
 - ✅ **Kotlin 优先，兼容 Java** —— `@JvmStatic` API，调用方无需使用 Kotlin
-- ✅ **现代工具链** —— Kotlin 2.2、AGP 8.13、Gradle 8.13、AndroidX
+- ✅ **现代工具链** —— Kotlin 2.2、AGP 9.5、Gradle 9.9、AndroidX
 - ✅ **依赖精简** —— 库模块仅依赖一个二进制驱动 JAR
 - ✅ **四语言界面** —— English、简体中文、日本語、한국어，内置语言切换，默认跟随系统
 
@@ -114,7 +114,7 @@ graph TB
 | Android | 5.0+（API 21） |
 | USB | 支持 USB Host / OTG |
 | 芯片 | CH340G、CH340C、CH340N 及兼容模块（VID `0x1A86` / PID `0x7523`） |
-| 构建 | JDK 17、Android SDK 36、Gradle 8.13 |
+| 构建 | JDK 17、Android SDK 36、Gradle 9.9.3 |
 | 工具 | 最新稳定版 Android Studio 或 Gradle 命令行 |
 
 ## 安装集成
@@ -368,8 +368,8 @@ USB-OTG-CH340-UART-interface/
 | `compileSdk` | 36 |
 | `minSdk` | 21 |
 | `targetSdk`（示例） | 30 |
-| Kotlin | 2.2.21 |
-| Gradle / AGP | 8.13 / 8.13.2 |
+| Kotlin | 2.2.10（AGP 内置） |
+| Gradle / AGP | 9.9.3 / 9.5.3 |
 
 **为什么 `targetSdk = 30`？** 内置的 WCH 驱动是闭源二进制，其创建
 `PendingIntent`、注册广播的方式不满足 Android 12+ 与 Android 14+ 的强制要求。

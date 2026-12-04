@@ -1,6 +1,5 @@
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -50,12 +49,6 @@ android {
         // is distributed via GitHub, not Google Play, so the Play target-API
         // requirement does not apply. See docs/MIGRATION.md.
         disable += "ExpiredTargetSdkVersion"
-    }
-}
-
-kotlin {
-    compilerOptions {
-        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 

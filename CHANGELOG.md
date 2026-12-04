@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.0.0] - 2026-12-04
 
-First modernized release: Kotlin sources, Gradle 8.13, AndroidX, and
+First modernized release: Kotlin sources, Gradle 9.9.3, AGP 9.5, AndroidX, and
 four-language documentation.
 
 ### Breaking changes
@@ -53,8 +53,10 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
 
 ### Changed
 
-- Build system: Gradle 4.6 → 8.13, AGP 3.2.1 → 8.13.2, Groovy DSL → Kotlin DSL
+- Build system: Gradle 4.6 → 9.9.3, AGP 3.2.1 → 9.5.3, Groovy DSL → Kotlin DSL
   with a version catalog (`gradle/libs.versions.toml`).
+- Kotlin now comes from AGP 9's built-in Kotlin support (2.2.10); the
+  `org.jetbrains.kotlin.android` plugin and its catalog entry were removed.
 - Dependencies: `com.android.support` → AndroidX; `jcenter()` → `google()` +
   `mavenCentral()`.
 - `compileSdk` 27 → 36; Java/Kotlin target 17.
@@ -82,6 +84,7 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
 ### Removed
 
 - `jcenter()` and the deprecated Android Support libraries.
+- The `org.jetbrains.kotlin.android` plugin (replaced by AGP 9 built-in Kotlin).
 - Generated `ExampleUnitTest` / `ExampleInstrumentedTest` boilerplate.
 - `.trae/` scratch documentation (content moved into `docs/`).
 

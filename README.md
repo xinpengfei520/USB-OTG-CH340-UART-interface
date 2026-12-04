@@ -7,7 +7,7 @@
 [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](CHANGELOG.md)
 [![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Gradle](https://img.shields.io/badge/Gradle-8.13-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
+[![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
 
@@ -65,7 +65,7 @@ relays, GPS modules, and other UART devices.
 - ✅ **Receive callback** — raw bytes delivered on a background thread
 - ✅ **Configurable UART** — baud rate, data bits, stop bits, parity, flow control
 - ✅ **Kotlin-first, Java-friendly** — `@JvmStatic` API, no Kotlin requirement for callers
-- ✅ **Modern toolchain** — Kotlin 2.2, AGP 8.13, Gradle 8.13, AndroidX
+- ✅ **Modern toolchain** — Kotlin 2.2, AGP 9.5, Gradle 9.9, AndroidX
 - ✅ **Small dependency footprint** — the library module only depends on the driver JAR
 - ✅ **Four UI languages** — English, 简体中文, 日本語, 한국어, with an in-app picker that follows the system by default
 
@@ -117,7 +117,7 @@ threading model, and USB permission flow.
 | Android | 5.0+ (API 21) |
 | USB | USB Host / OTG support |
 | Chip | CH340G, CH340C, CH340N and compatible modules (VID `0x1A86` / PID `0x7523`) |
-| Build | JDK 17, Android SDK 36, Gradle 8.13 |
+| Build | JDK 17, Android SDK 36, Gradle 9.9.3 |
 | Tooling | Latest stable Android Studio or the Gradle CLI |
 
 ## Installation
@@ -374,8 +374,8 @@ USB-OTG-CH340-UART-interface/
 | `compileSdk` | 36 |
 | `minSdk` | 21 |
 | `targetSdk` (sample) | 30 |
-| Kotlin | 2.2.21 |
-| Gradle / AGP | 8.13 / 8.13.2 |
+| Kotlin | 2.2.10 (AGP built-in) |
+| Gradle / AGP | 9.9.3 / 9.5.3 |
 
 **Why `targetSdk = 30`?** The bundled WCH driver is closed source and creates
 `PendingIntent`s / registers receivers without the flags required by Android 12+

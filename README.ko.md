@@ -7,7 +7,7 @@
 [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)](CHANGELOG.md)
 [![API](https://img.shields.io/badge/API-21%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=21)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF.svg?logo=kotlin&logoColor=white)](https://kotlinlang.org)
-[![Gradle](https://img.shields.io/badge/Gradle-8.13-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
+[![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
 
@@ -64,7 +64,7 @@ Arduino, ESP32/ESP8266, STM32, 센서, 릴레이, GPS 모듈 등 UART 장치를 
 - ✅ **수신 콜백** — 백그라운드 스레드에서 원시 바이트 수신
 - ✅ **UART 설정 변경** — 보레이트, 데이터 비트, 정지 비트, 패리티, 흐름 제어
 - ✅ **Kotlin 우선, Java 호환** — `@JvmStatic` API로 Java에서도 사용 가능
-- ✅ **최신 툴체인** — Kotlin 2.2, AGP 8.13, Gradle 8.13, AndroidX
+- ✅ **최신 툴체인** — Kotlin 2.2, AGP 9.5, Gradle 9.9, AndroidX
 - ✅ **가벼운 의존성** — 라이브러리 모듈은 바이너리 드라이버 JAR에만 의존
 - ✅ **4개 언어 UI** — English, 简体中文, 日本語, 한국어, 앱 내 전환 지원(기본값: 시스템 설정 따르기)
 
@@ -116,7 +116,7 @@ graph TB
 | Android | 5.0+ (API 21) |
 | USB | USB Host / OTG 지원 |
 | 칩 | CH340G, CH340C, CH340N 및 호환 모듈 (VID `0x1A86` / PID `0x7523`) |
-| 빌드 | JDK 17, Android SDK 36, Gradle 8.13 |
+| 빌드 | JDK 17, Android SDK 36, Gradle 9.9.3 |
 | 도구 | 최신 안정 버전 Android Studio 또는 Gradle CLI |
 
 ## 설치
@@ -373,8 +373,8 @@ USB-OTG-CH340-UART-interface/
 | `compileSdk` | 36 |
 | `minSdk` | 21 |
 | `targetSdk` (샘플) | 30 |
-| Kotlin | 2.2.21 |
-| Gradle / AGP | 8.13 / 8.13.2 |
+| Kotlin | 2.2.10 (AGP 내장) |
+| Gradle / AGP | 9.9.3 / 9.5.3 |
 
 **`targetSdk = 30`인 이유:** 포함된 WCH 드라이버는 클로즈드소스 바이너리이며,
 `PendingIntent` 생성과 BroadcastReceiver 등록이 Android 12+ 및 Android 14+의

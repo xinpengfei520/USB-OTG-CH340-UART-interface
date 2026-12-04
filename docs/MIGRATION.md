@@ -1,6 +1,6 @@
 # Migration guide: v1 → v2
 
-Version 2.0.0 modernizes the project (Kotlin, Gradle 8.13, AGP 8.13, AndroidX)
+Version 2.0.0 modernizes the project (Kotlin, Gradle 9.9.3, AGP 9.5, AndroidX)
 and contains source-incompatible API changes. The library package names and the
 CH340 driver behavior are unchanged.
 
@@ -8,7 +8,7 @@ CH340 driver behavior are unchanged.
 
 | v1 | v2 |
 | --- | --- |
-| Gradle 4.6, AGP 3.2.1 | Gradle 8.13, AGP 8.13.2 |
+| Gradle 4.6, AGP 3.2.1 | Gradle 9.9.3, AGP 9.5.3 (built-in Kotlin) |
 | Groovy `build.gradle` | `build.gradle.kts` + `gradle/libs.versions.toml` |
 | `jcenter()` | `google()` + `mavenCentral()` |
 | `com.android.support:appcompat-v7` | `androidx.appcompat:appcompat` |
