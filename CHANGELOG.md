@@ -43,7 +43,8 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
   error codes (`ERROR_NOT_INITIALIZED`, `ERROR_INVALID_HEX`).
 - ViewBinding-based sample UI with a live receive console, connection status and
   a clear button.
-- UI translations: English, 简体中文, 日本語, 한국어.
+- UI translations (English, 简体中文, 日本語, 한국어) and an in-app language
+  picker that follows the system language by default.
 - Lifecycle-safe USB attach/detach and permission handling in the sample.
 - Unit tests for the HEX encoder/decoder.
 - Consumer ProGuard rules for apps that enable R8/ProGuard.
@@ -59,6 +60,8 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
 - `compileSdk` 27 → 36; Java/Kotlin target 17.
 - Reader poll interval reduced from 1000 ms to 100 ms; receive buffer increased
   from 32 to 64 bytes.
+- Only the four supported UI languages are packaged; Android 13+ receives a
+  generated `LocaleConfig` for per-app language settings.
 - README rewritten with badges, feature overview, quick start, API reference,
   FAQ, roadmap and a four-language switcher.
 - Documentation reorganized: `.trae/documents/project_dev.md` was replaced by
@@ -67,6 +70,7 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
 ### Fixed
 
 - HEX writes used the original byte count instead of the encoded length.
+- The ActionBar title now follows the in-app language on Android 12 and lower.
 - USB receiver registration is now lifecycle-safe and uses `ContextCompat`.
 - USB attach/detach broadcasts are handled; the manifest uses separate intent
   filters and declares `android:exported`.

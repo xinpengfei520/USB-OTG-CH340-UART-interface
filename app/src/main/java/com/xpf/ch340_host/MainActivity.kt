@@ -9,6 +9,7 @@ import android.hardware.usb.UsbDevice
 import android.hardware.usb.UsbManager
 import android.os.Bundle
 import android.widget.Toast
+import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.xpf.ch340_host.databinding.ActivityMainBinding
@@ -65,6 +66,9 @@ class MainActivity : AppCompatActivity(), InitCH340.IUsbPermissionListener {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        // The ActionBar label is resolved by the system on Android 12 and lower,
+        // so set it from the activity resources to follow the in-app language.
+        supportActionBar?.title = getString(R.string.app_name)
 
         InitCH340.setListener(this)
         InitCH340.setDataListener { data ->
@@ -76,6 +80,7 @@ class MainActivity : AppCompatActivity(), InitCH340.IUsbPermissionListener {
         binding.btnSend.setOnClickListener { sendData() }
         binding.btnFormat.setOnClickListener { toggleFormat() }
         binding.btnClear.setOnClickListener { binding.tvReceive.text = "" }
+        binding.btnLanguage.setOnClickListener { showLanguageDialog() }
         updateStatus()
     }
 
@@ -120,6 +125,24 @@ class MainActivity : AppCompatActivity(), InitCH340.IUsbPermissionListener {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
         manager.requestPermission(device, permissionIntent)
+    }
+
+    private fun showLanguageDialog() {
+        val labels = arrayOf(
+            getString(R.string.language_system),
+            getString(R.string.language_english),
+            getString(R.string.language_chinese),
+            getString(R.string.language_japanese),
+            getString(R.string.language_korean),
+        )
+        AlertDialog.Builder(this)
+            .setTitle(R.string.language_dialog_title)
+            .setSingleChoiceItems(labels, AppLocale.selectionIndex()) { dialog, which ->
+                dialog.dismiss()
+                AppLocale.setLanguage(AppLocale.tags[which])
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
     }
 
     private fun sendData() {

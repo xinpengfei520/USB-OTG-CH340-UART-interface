@@ -1,6 +1,14 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">CH340 Host</string>
 
+    <string name="language">Language</string>
+    <string name="language_dialog_title">App language</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_chinese" translatable="false">简体中文</string>
+    <string name="language_japanese" translatable="false">日本語</string>
+    <string name="language_korean" translatable="false">한국어</string>
+
     <string name="status_connected">USB: CH340 connected</string>
     <string name="status_disconnected">USB: CH340 not connected</string>
 

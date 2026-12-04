@@ -1,6 +1,10 @@
 <resources>
     <string name="app_name">CH340 シリアル</string>
 
+    <string name="language">言語</string>
+    <string name="language_dialog_title">アプリの言語</string>
+    <string name="language_system">システムに従う</string>
+
     <string name="status_connected">USB：CH340 接続済み</string>
     <string name="status_disconnected">USB：CH340 未接続</string>
 

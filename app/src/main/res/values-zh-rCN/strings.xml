@@ -1,6 +1,10 @@
 <resources>
     <string name="app_name">CH340 串口助手</string>
 
+    <string name="language">语言</string>
+    <string name="language_dialog_title">应用语言</string>
+    <string name="language_system">跟随系统</string>
+
     <string name="status_connected">USB：CH340 已连接</string>
     <string name="status_disconnected">USB：CH340 未连接</string>
 

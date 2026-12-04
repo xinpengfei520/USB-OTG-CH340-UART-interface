@@ -21,6 +21,7 @@ adapters over USB OTG without root. The library wraps the closed-source WCH
 app/src/main/java/com/xpf/ch340_host/
   MainActivity.kt      UI, USB permission, send/receive console
   MyApplication.kt     Application context holder
+  AppLocale.kt         Per-app language (follows system by default)
 ch340-library/src/main/java/com/xpf/ch340_library/
   CH340Master.kt       public entry point, application context
   driver/InitCH340.kt  discovery, permission, driver lifecycle, UART config
@@ -108,7 +109,11 @@ the default build. Instrumented tests are not used.
 - One responsibility per object; no dependency injection framework.
 - Log through `LogUtils`; no direct `Log.*` in library code.
 - Keep user-visible strings in `res/values/strings.xml` (plus `-zh-rCN`, `-ja`,
-  `-ko`). No hardcoded UI text.
+  `-ko`). No hardcoded UI text. The four language names are marked
+  `translatable="false"` because they are shown in their own language.
+- Per-app language uses `AppLocale` (`AppCompatDelegate.setApplicationLocales`).
+  An empty locale list means "follow system" and is the default; the
+  `autoStoreLocales` service in the manifest persists the choice on API < 33.
 - Commit messages: Conventional Commits (`feat:`, `fix:`, `docs:`, `refactor:`).
 - The project is Apache-2.0. Keep the license header in the root LICENSE only;
   no per-file headers are required.

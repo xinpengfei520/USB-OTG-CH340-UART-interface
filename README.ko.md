@@ -66,6 +66,7 @@ Arduino, ESP32/ESP8266, STM32, 센서, 릴레이, GPS 모듈 등 UART 장치를 
 - ✅ **Kotlin 우선, Java 호환** — `@JvmStatic` API로 Java에서도 사용 가능
 - ✅ **최신 툴체인** — Kotlin 2.2, AGP 8.13, Gradle 8.13, AndroidX
 - ✅ **가벼운 의존성** — 라이브러리 모듈은 바이너리 드라이버 JAR에만 의존
+- ✅ **4개 언어 UI** — English, 简体中文, 日本語, 한국어, 앱 내 전환 지원(기본값: 시스템 설정 따르기)
 
 ## 아키텍처
 
@@ -270,7 +271,7 @@ override fun onDestroy() {
 - ASCII / HEX 전송 모드
 - 지우기 버튼
 - 장치 연결/해제 자동 처리
-- 다국어 UI: English, 简体中文, 日本語, 한국어
+- 앱 내 전환이 가능한 다국어 UI: English, 简体中文, 日本語, 한국어 (기본값: 시스템 설정 따르기)
 
 빌드:
 

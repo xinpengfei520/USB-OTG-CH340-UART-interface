@@ -37,6 +37,14 @@ android {
         viewBinding = true
     }
 
+    androidResources {
+        // Ship only the four supported UI languages (English is the default),
+        // and generate locale_config.xml so Android 13+ can show them in the
+        // system per-app language settings.
+        localeFilters += setOf("en", "zh-rCN", "ja", "ko")
+        generateLocaleConfig = true
+    }
+
     lint {
         // The closed-source WCH driver cannot run with targetSdk 31+. This sample
         // is distributed via GitHub, not Google Play, so the Play target-API

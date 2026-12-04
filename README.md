@@ -67,6 +67,7 @@ relays, GPS modules, and other UART devices.
 - ✅ **Kotlin-first, Java-friendly** — `@JvmStatic` API, no Kotlin requirement for callers
 - ✅ **Modern toolchain** — Kotlin 2.2, AGP 8.13, Gradle 8.13, AndroidX
 - ✅ **Small dependency footprint** — the library module only depends on the driver JAR
+- ✅ **Four UI languages** — English, 简体中文, 日本語, 한국어, with an in-app picker that follows the system by default
 
 ## Architecture
 
@@ -271,7 +272,7 @@ The `app` module is a complete serial terminal:
 - ASCII / HEX send modes;
 - clear button;
 - automatic attach/detach handling;
-- localized UI: English, 简体中文, 日本語, 한국어.
+- localized UI with an in-app picker: English, 简体中文, 日本語, 한국어 (follows the system by default).
 
 Build it with:
 
