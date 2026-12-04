@@ -16,6 +16,14 @@
 [![GitHub issues](https://img.shields.io/github/issues/xinpengfei520/USB-OTG-CH340-UART-interface.svg)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/issues)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
+<p align="center">
+  <img src="docs/images/architecture.webp" alt="アーキテクチャ図：Android アプリ → ch340-library → WCH ドライバ → USB OTG → CH340 → UART デバイス" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Android アプリ → ch340-library → CH34xUARTDriver.jar → USB Host API → CH340 → UART デバイス</sub>
+</p>
+
 ---
 
 ## 目次

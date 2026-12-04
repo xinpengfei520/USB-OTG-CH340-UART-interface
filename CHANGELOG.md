@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - UI translations: English, 简体中文, 日本語, 한국어.
 - `docs/ARCHITECTURE.md`, `docs/ARCHITECTURE.zh-CN.md` and `docs/MIGRATION.md`.
 - Four README variants with a language switcher.
+- Architecture diagram (`docs/images/architecture.webp`) displayed near the top of every README.
 - `CLAUDE.md`, `CONTRIBUTING.md`, issue/PR templates, Dependabot and GitHub Actions CI.
 - Unit tests for the HEX encoder/decoder.
 
