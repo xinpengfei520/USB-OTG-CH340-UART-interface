@@ -8,6 +8,8 @@ import android.content.IntentFilter
 import android.hardware.usb.UsbDevice
 import android.hardware.usb.UsbManager
 import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
@@ -80,8 +82,23 @@ class MainActivity : AppCompatActivity(), InitCH340.IUsbPermissionListener {
         binding.btnSend.setOnClickListener { sendData() }
         binding.btnFormat.setOnClickListener { toggleFormat() }
         binding.btnClear.setOnClickListener { binding.tvReceive.text = "" }
-        binding.btnLanguage.setOnClickListener { showLanguageDialog() }
         updateStatus()
+    }
+
+    override fun onCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.menu_main, menu)
+        return true
+    }
+
+    override fun onOptionsItemSelected(item: MenuItem): Boolean {
+        return when (item.itemId) {
+            R.id.action_language -> {
+                showLanguageDialog()
+                true
+            }
+
+            else -> super.onOptionsItemSelected(item)
+        }
     }
 
     override fun onDestroy() {

@@ -62,6 +62,7 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
   from 32 to 64 bytes.
 - Only the four supported UI languages are packaged; Android 13+ receives a
   generated `LocaleConfig` for per-app language settings.
+- The language picker is a globe action in the top-right of the ActionBar.
 - README rewritten with badges, feature overview, quick start, API reference,
   FAQ, roadmap and a four-language switcher.
 - Documentation reorganized: `.trae/documents/project_dev.md` was replaced by
