@@ -1,5 +1,10 @@
 * text=auto eol=lf
 
+# Explicit language detection for GitHub linguist.
+*.kt linguist-language=Kotlin
+*.kts linguist-language=Kotlin
+*.java linguist-language=Java
+
 *.jar binary
 *.png binary
 *.jpg binary
