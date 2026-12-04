@@ -10,6 +10,7 @@
 [![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
+[![Download APK](https://img.shields.io/badge/Download-APK-success.svg?logo=android&logoColor=white)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest)
 
 [![GitHub stars](https://img.shields.io/github/stars/xinpengfei520/USB-OTG-CH340-UART-interface.svg?style=social)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/xinpengfei520/USB-OTG-CH340-UART-interface.svg?style=social)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/network/members)
@@ -22,6 +23,12 @@
 
 <p align="center">
   <sub>Android 应用 → ch340-library → CH34xUARTDriver.jar → USB Host API → CH340 → UART 设备</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest">
+    <img src="https://img.shields.io/badge/Download_APK-v2.0.0-success?style=for-the-badge&logo=android&logoColor=white" alt="下载 APK">
+  </a>
 </p>
 
 ---
@@ -118,6 +125,14 @@ graph TB
 | 工具 | 最新稳定版 Android Studio 或 Gradle 命令行 |
 
 ## 安装集成
+
+### 方式一：安装预编译 APK
+
+从 [GitHub Releases](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest)
+下载签名 APK，要求 Android 5.0+（API 21）。如果之前安装过 debug 版本，请先卸载，
+因为签名不同无法直接覆盖安装。
+
+### 方式二：把库加入你的项目
 
 本库以源码模块形式分发（尚未发布到 Maven Central）。克隆仓库后把模块加入项目：
 

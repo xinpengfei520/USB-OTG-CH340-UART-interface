@@ -10,6 +10,7 @@
 [![Gradle](https://img.shields.io/badge/Gradle-9.9.3-02303A.svg?logo=gradle&logoColor=white)](https://gradle.org)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](https://developer.android.com)
+[![Download APK](https://img.shields.io/badge/Download-APK-success.svg?logo=android&logoColor=white)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest)
 
 [![GitHub stars](https://img.shields.io/github/stars/xinpengfei520/USB-OTG-CH340-UART-interface.svg?style=social)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/xinpengfei520/USB-OTG-CH340-UART-interface.svg?style=social)](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/network/members)
@@ -22,6 +23,12 @@
 
 <p align="center">
   <sub>Android app → ch340-library → CH34xUARTDriver.jar → USB Host API → CH340 → UART device</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest">
+    <img src="https://img.shields.io/badge/Download_APK-v2.0.0-success?style=for-the-badge&logo=android&logoColor=white" alt="Download the APK">
+  </a>
 </p>
 
 ---
@@ -121,6 +128,15 @@ threading model, and USB permission flow.
 | Tooling | Latest stable Android Studio or the Gradle CLI |
 
 ## Installation
+
+### Option 1: Install the prebuilt app
+
+Download the signed APK from
+[GitHub Releases](https://github.com/xinpengfei520/USB-OTG-CH340-UART-interface/releases/latest).
+It requires Android 5.0+ (API 21). If you previously installed a debug build,
+uninstall it first because the signing keys differ.
+
+### Option 2: Add the library to your project
 
 The library is distributed as a source module (it is not published to Maven
 Central). Clone the repository and add the module to your project:

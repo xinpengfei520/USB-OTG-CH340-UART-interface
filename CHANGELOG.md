@@ -94,6 +94,12 @@ See [docs/MIGRATION.md](docs/MIGRATION.md) for the complete migration guide.
 - GitHub Actions CI (build + unit tests + APK artifact), Dependabot, issue
   templates and pull request template.
 
+### Distribution
+
+- Signed `USB-OTG-CH340-UART-interface-v2.0.0.apk` attached to the GitHub
+  `v2.0.0` release, with local release signing configured through the
+  git-ignored `keystore.properties`.
+
 ## [1.0.0] - 2018-03-12
 
 ### Added

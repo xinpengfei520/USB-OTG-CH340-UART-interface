@@ -10,4 +10,7 @@ captures/
 *.apk
 *.aab
 *.keystore
+*.jks
+keystore.properties
+keystores/
 !debug.keystore

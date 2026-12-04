@@ -123,9 +123,25 @@ the default build. Instrumented tests are not used.
 - The project is Apache-2.0. Keep the license header in the root LICENSE only;
   no per-file headers are required.
 
+## Release signing
+
+- `keystore.properties` (git-ignored) points to
+  `keystores/usb-otg-ch340-release.jks`; both files are local-only.
+  **Back them up** — losing the key prevents users from updating the app.
+- `./gradlew :app:assembleRelease` produces a signed
+  `app/build/outputs/apk/release/app-release.apk` when the properties file
+  exists. Without it, the release build is unsigned (CI only builds debug).
+- Verify with
+  `$ANDROID_HOME/build-tools/36.0.0/apksigner verify --print-certs <apk>`.
+- Never commit the keystore, `keystore.properties`, or passwords. The
+  `.gitignore` covers `*.jks`, `keystore.properties`, and `keystores/`.
+
 ## Release checklist
 
 1. Bump `versionCode` / `versionName` in `app/build.gradle.kts`.
 2. Add a `CHANGELOG.md` entry (Keep a Changelog format).
-3. Verify `./gradlew assembleDebug testDebugUnitTest` passes.
-4. Tag `vX.Y.Z` and publish a GitHub release.
+3. Run `./gradlew assembleDebug testDebugUnitTest lintDebug` and
+   `./gradlew :app:assembleRelease`.
+4. Verify the APK signature and SHA-256 checksum.
+5. Tag `vX.Y.Z`, publish a GitHub release with the signed APK, and update the
+   README download link if needed.
